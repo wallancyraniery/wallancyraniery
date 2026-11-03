@@ -2,7 +2,7 @@
 
 Capturas reais de Chrome headless, sem composição ou edição de pixels. Conteúdo e nomes exclusivamente fictícios, já presentes no protótipo. Não são evidência de uso institucional ou validação profissional.
 
-**Aplicação:** [educacao_inclusiva](https://github.com/wallancyraniery/educacao_inclusiva), commit `e7098ca5f9898039889187ee6bb3cb9ba78e51f2`.
+**Aplicação:** protótipo histórico Percurso, atualmente mantido em repositório de código-fonte privado; commit de origem `e7098ca5f9898039889187ee6bb3cb9ba78e51f2`. Estas capturas são anteriores ao Planeja Inclusão e não representam as telas da versão atual.
 
 **Ambiente:** Next.js em desenvolvimento, executado em `http://127.0.0.1:3107`, sem deploy. Navegador restrito a requisições locais. Nesta recaptura desktop foi usada temporariamente a configuração `devIndicators: false` do Next.js 16; ela foi removida da cópia da aplicação após a sessão.
 
