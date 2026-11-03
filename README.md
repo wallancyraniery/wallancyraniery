@@ -33,17 +33,23 @@ O envio de interesse não confirma reserva nem garante disponibilidade. Reservas
 
 [Fluxo do produto](projects/locorienta.md#como-a-plataforma-funciona) · [Visuais ilustrativos](projects/locorienta.md#demonstrações-visuais) · [Arquitetura e segurança](projects/locorienta.md#engenharia-e-tecnologias) · [Evidências e limites](projects/locorienta.md#evidências-e-limites-de-validação)
 
-### ♿ [Percurso — Educação Inclusiva](projects/percurso.md)
+### ♿ [Planeja Inclusão — planejamento e acompanhamento educacional individualizado](projects/planeja-inclusao.md)
 
-**Repositório público · Protótipo em Discovery**
+**Produto Improve em validação · Código-fonte privado**
 
-Protótipo navegável com fluxo de avaliação, indicadores, habilidades, objetivos, atividades e composição demonstrativa de documento educacional. Desenvolvido com Next.js, React, TypeScript, regras de domínio explícitas, dados fictícios e testes. **Não é uma solução clínica ou institucional validada.**
+Aplicação web para apoiar profissionais da educação na organização de observações, objetivos, alternativas de orientação, adaptações e revisão de planos educacionais. O fluxo permite tomar decisões explícitas, gerar prévias, exportar PDF e salvar um arquivo JSON editável localmente. A identidade profissional é separada dos dados do planejamento.
 
-<a href="projects/percurso.md"><img src="projects/assets/percurso/painel-inicial-desktop.png" width="280" alt="Captura real do painel do Percurso com dados fictícios; abrir a apresentação técnica pública"></a>
+**Engenharia:** Next.js, React, TypeScript, Supabase Auth, validação no servidor, testes automatizados e GitHub Actions. O cadastro é restrito; a autenticação hospedada e a entrega de e-mails ainda aguardam validação de ponta a ponta.
 
-*Captura real do protótipo local com dados fictícios. Clique para conhecer a apresentação técnica.*
+**[Ver a apresentação técnica pública](projects/planeja-inclusao.md)** · [Fluxo funcional](projects/planeja-inclusao.md#como-funciona) · [Arquitetura e decisões](projects/planeja-inclusao.md#engenharia-e-decisões) · [Evidências e limites](projects/planeja-inclusao.md#evidências-de-qualidade-e-limites)
 
-**[Ver apresentação técnica e capturas](projects/percurso.md) · [Explorar o código público](https://github.com/wallancyraniery/educacao_inclusiva)**
+### Histórico: [Percurso — Educação Inclusiva](projects/percurso.md)
+
+**Protótipo anterior em Discovery · Código-fonte privado**
+
+O Percurso investigou a sequência avaliação → indicadores → habilidades → objetivos → atividades → documento. As [capturas reais dessa versão anterior](projects/percurso.md#capturas-reais-do-protótipo) continuam disponíveis com dados fictícios, identificadas como históricas; não representam as telas atuais do Planeja Inclusão.
+
+[Conhecer o histórico do protótipo](projects/percurso.md)
 
 ## Formação e trajetória
 
@@ -62,7 +68,7 @@ Tenho interesse em posições de **desenvolvimento backend ou full-stack**, alé
 
 Software developer working across **backend, full-stack engineering and product development**, with experience in TypeScript, Next.js, React, Python, PostgreSQL, Docker, Supabase, and automated testing.
 
-I help build practical software solutions for operational problems, from requirements and product decisions to architecture, implementation, security and validation. Current highlights include **LocOrienta** (private-code SaaS in pilot deployment) and **Percurso**, a public inclusive-education discovery prototype.
+I help build practical software solutions for operational problems, from requirements and product decisions to architecture, implementation, security and validation. Current highlights include **LocOrienta** (private-code SaaS in pilot deployment) and **Planeja Inclusão**, an invitation-only educational-planning product under professional review, with private source code and a public technical case study. The earlier Percurso prototype is documented separately.
 
 Open to backend/full-stack roles, software projects and collaboration.
 

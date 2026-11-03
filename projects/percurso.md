@@ -1,8 +1,8 @@
 # Percurso — Educação Inclusiva
 
-**Protótipo em Discovery · Código público · Dados fictícios**
+**Protótipo histórico em Discovery · Código-fonte privado · Dados fictícios**
 
-[Repositório do protótipo](https://github.com/wallancyraniery/educacao_inclusiva) · [Voltar ao perfil](../README.md)
+[Conhecer a evolução: Planeja Inclusão](planeja-inclusao.md) · [Voltar ao perfil](../README.md)
 
 [Funcionamento](#como-o-percurso-é-explorado) · [Capturas reais](#capturas-reais-do-protótipo) · [Engenharia](#engenharia-e-organização) · [Evidências e limites](#evidências-e-limites)
 
@@ -12,7 +12,7 @@
 
 Como apoiar profissionais da educação inclusiva na passagem de observações de uma avaliação para um planejamento de ações educacionais? O Percurso explora essa hipótese por meio de um protótipo navegável, antes de definir uma arquitetura de produção.
 
-O objetivo do Discovery é verificar se a sequência proposta representa o raciocínio dos profissionais, quais informações ajudam a decidir e onde as sugestões precisam de contexto. A identidade “Percurso” é provisória; as telas não demonstram adoção institucional ou atendimento real.
+O objetivo do Discovery é verificar se a sequência proposta representa o raciocínio dos profissionais, quais informações ajudam a decidir e onde as sugestões precisam de contexto. A identidade “Percurso” pertence a esta etapa histórica de Discovery. O projeto evoluiu para o [Planeja Inclusão](planeja-inclusao.md); as telas abaixo não representam a versão atual nem demonstram adoção institucional ou atendimento real.
 
 ## Como o percurso é explorado
 
@@ -50,7 +50,7 @@ As prévias organizam uma discussão sobre conteúdo e responsabilidades. Não s
 
 As quatro imagens abaixo são **capturas reais de navegador**, feitas localmente com os dados fictícios já versionados. Não são mockups ou imagens geradas. Nomes, datas, contadores e perfis pertencem à demonstração; não representam pessoas ou resultados reais.
 
-Origem: `http://127.0.0.1:3107`, Chrome headless, viewport desktop **1440 × 1100**, commit [`e7098ca`](https://github.com/wallancyraniery/educacao_inclusiva/commit/e7098ca5f9898039889187ee6bb3cb9ba78e51f2). A [ficha das capturas](assets/percurso/capturas.md) registra rotas, enquadramentos, ações, dimensões e hashes. Clique em uma imagem para inspecionar o original.
+Origem: `http://127.0.0.1:3107`, Chrome headless, viewport desktop **1440 × 1100**, commit de origem e7098ca (hoje em repositório privado). A [ficha das capturas](assets/percurso/capturas.md) registra rotas, enquadramentos, ações, dimensões e hashes. Clique em uma imagem para inspecionar o original.
 
 ### Painel inicial
 
@@ -97,7 +97,7 @@ A conferência adicional em Chrome local verificou as quatro rotas em desktop e 
 
 Essa evidência se limita ao protótipo e aos cenários observados. Não constitui auditoria completa de acessibilidade, teste de dispositivo físico ou validação clínica, pedagógica ou institucional. As capturas desktop foram refeitas com `devIndicators: false` em uma configuração temporária da cópia local, removida após a sessão; os avisos demonstrativos foram preservados. Build de produção e auditoria de dependências não foram executados nesta etapa.
 
-**Fora do protótipo atual:** banco de dados, autenticação, autorização de produção, IA, API, integrações, persistência durável, exportação PDF, impressão, assinatura e hospedagem operacional. A apresentação não anuncia essas capacidades como implementadas.
+**Fora do escopo desta versão histórica:** banco de dados, autenticação, autorização de produção, IA, API, integrações, persistência durável, exportação PDF, impressão, assinatura e hospedagem operacional. A apresentação não anuncia essas capacidades como implementadas.
 
 ## Próximos passos do Discovery
 
@@ -105,6 +105,6 @@ Validar com profissionais a sequência proposta, os campos de avaliação, as as
 
 ## Meu papel
 
-O projeto demonstra competências em **desenvolvimento de produto e frontend, modelagem de domínio, regras transparentes, testes e documentação de limites**. A contribuição técnica pode ser examinada no [código público](https://github.com/wallancyraniery/educacao_inclusiva).
+O projeto demonstra competências em **desenvolvimento de produto e frontend, modelagem de domínio, regras transparentes, testes e documentação de limites**. A contribuição técnica é apresentada por meio das evidências, das capturas e da documentação pública; o repositório de código-fonte agora é privado.
 
-[Voltar ao perfil](../README.md) · [README do protótipo neste commit](https://github.com/wallancyraniery/educacao_inclusiva/blob/e7098ca5f9898039889187ee6bb3cb9ba78e51f2/README.md)
+[Voltar ao perfil](../README.md) · [Conhecer o produto que surgiu deste Discovery](planeja-inclusao.md)
