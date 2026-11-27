@@ -1,6 +1,6 @@
 # LocOrienta — plataforma SaaS para locadoras de veículos
 
-**Produto da Improve · Implantação piloto · Código-fonte privado**
+**Implantação piloto · Código-fonte privado**
 
 [Conhecer a página pública](https://locacao-carros.vercel.app) · [Voltar ao perfil](../README.md)
 
@@ -150,7 +150,7 @@ O [site público](https://locacao-carros.vercel.app) apresenta a proposta do pro
 
 ## Meu papel
 
-Participo da construção da LocOrienta conectando **decisões de produto, desenvolvimento de software, arquitetura, segurança, testes e implantação** na Improve.
+Participo da construção da LocOrienta conectando **decisões de produto, desenvolvimento de software, arquitetura, segurança, testes e implantação** no projeto.
 
 Tenho interesse em oportunidades de desenvolvimento **backend e full-stack**, projetos sob medida e parcerias para criar soluções úteis para operações reais.
 
