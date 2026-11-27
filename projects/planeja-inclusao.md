@@ -1,6 +1,6 @@
 # Planeja Inclusão — planejamento e acompanhamento educacional individualizado
 
-**Produto da Improve · Versão operacional em validação · Código-fonte privado**
+**Versão operacional em validação · Código-fonte privado**
 
 [Voltar ao perfil](../README.md) · [Conhecer o histórico do Percurso](percurso.md)
 
