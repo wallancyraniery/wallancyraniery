@@ -4,7 +4,7 @@
 
 Construo software para transformar processos e necessidades de negócio em produtos digitais utilizáveis. Atuo da compreensão do problema à implementação, com atenção a **modelagem de dados, segurança, testes automatizados, arquitetura e experiência de uso**.
 
-Na **Improve**, participo da definição e evolução de soluções de software, conectando estratégia de produto e execução técnica. Minha experiência anterior em operações industriais e processos SMD complementa minha forma de analisar problemas, confiabilidade e melhoria contínua.
+Minha experiência anterior em operações industriais e processos SMD complementa minha forma de analisar problemas, confiabilidade e melhoria contínua.
 
 ## Tecnologias
 
