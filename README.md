@@ -1,75 +1,100 @@
 # Wallancy Raniery
 
-**Desenvolvedor de Software e Produto** · Backend e full-stack · Soluções SaaS para operações reais
+**Desenvolvedor de Software | Backend · Full-stack · Mobile**
 
-Construo software para transformar processos e necessidades de negócio em produtos digitais utilizáveis. Atuo da compreensão do problema à implementação, com atenção a **modelagem de dados, segurança, testes automatizados, arquitetura e experiência de uso**.
+Desenvolvo aplicações, APIs e integrações com foco em confiabilidade, segurança e resolução de problemas reais. Minha experiência em processos industriais e eletrônica SMD contribui para uma abordagem orientada a dados, melhoria contínua e resultados verificáveis.
 
-Minha experiência anterior em operações industriais e processos SMD complementa minha forma de analisar problemas, confiabilidade e melhoria contínua.
+[LinkedIn](https://www.linkedin.com/in/wallancyraniery/) · [Projetos em destaque](#projetos-em-destaque) · [English summary](#english-summary)
 
-## Tecnologias
+## Competências técnicas
 
-| Área | Stack e práticas |
+| Área | Tecnologias e práticas |
 | --- | --- |
-| Backend e dados | Python, Node.js, TypeScript, PostgreSQL, SQL, APIs REST, Drizzle ORM |
-| Web | React, Next.js, JavaScript, TypeScript |
-| Infraestrutura e qualidade | Docker, Linux, Git, GitHub Actions, Supabase, Vercel, testes automatizados, CI, migrations |
-| Produto e engenharia | Discovery, modelagem de domínio, controle de acesso, integração de sistemas, documentação técnica |
+| Backend | Python, Node.js, Bun, TypeScript, NestJS, Fastify, APIs REST |
+| Dados e sistemas distribuídos | PostgreSQL, SQL, Drizzle ORM, MikroORM, SQS, transações, idempotência, inbox/outbox |
+| Web e mobile | React, Next.js, React Native, Expo, JavaScript, TypeScript |
+| Engenharia e infraestrutura | Linux, Docker, Git, GitHub Actions, Supabase, Vercel, migrations, testes automatizados |
 
 ## Projetos em destaque
 
-### 🚗 [LocOrienta — SaaS para locadoras de veículos](projects/locorienta.md)
+### 01 · [Processador distribuído de transações financeiras](https://github.com/wallancyraniery/jungle-backend-challenge)
+
+**Desafio técnico · Código-fonte público**
+
+Backend que processa operações financeiras por HTTP e mensageria, protegendo a consistência do saldo sob concorrência, entregas duplicadas e interrupções de processos.
+
+- Precisão monetária com `bigint` e PostgreSQL `numeric`, ledger imutável e reconciliação.
+- Idempotência persistente, transações atômicas, inbox/outbox e workers de recuperação.
+- Validação local com PostgreSQL, mensageria SQS emulada e múltiplas instâncias.
+
+**Resultado observado:** 288 operações sintéticas nos ensaios de carga, sem erros técnicos e com todas as carteiras conciliadas. Os resultados são locais, não representam capacidade de produção.
+
+`TypeScript` · `Bun` · `NestJS` · `PostgreSQL` · `MikroORM` · `SQS` · `Docker`
+
+[Repositório e instruções](https://github.com/wallancyraniery/jungle-backend-challenge) · [Arquitetura](https://github.com/wallancyraniery/jungle-backend-challenge/blob/main/ARCHITECTURE.md) · [Resultados de carga](https://github.com/wallancyraniery/jungle-backend-challenge/blob/main/docs/desempenho.md)
+
+### 02 · [LocOrienta — gestão de locadoras de veículos](projects/locorienta.md)
 
 **Implantação piloto · Código-fonte privado**
 
-Plataforma para cadastro de locadoras, gestão de frota, fotografias e valores dos veículos, vitrine pública individual e acompanhamento de interessados. Inclui autenticação, primeiro acesso assistido, isolamento entre organizações, testes e validações de segurança.
+Plataforma de gestão de frota, publicação de veículos e acompanhamento de interessados, com autenticação, isolamento entre organizações e controle de acesso.
 
-<a href="projects/locorienta.md"><img src="projects/assets/locorienta/plataforma_inteligente_para_locadoras.png" width="280" alt="Mockup ilustrativo da LocOrienta com dados demonstrativos; abrir a apresentação técnica pública"></a>
+<a href="projects/locorienta.md"><img src="projects/assets/locorienta/plataforma_inteligente_para_locadoras.png" width="380" alt="Apresentação ilustrativa da interface da LocOrienta"></a>
 
-*Mockup ilustrativo com dados demonstrativos. Clique para conhecer a apresentação técnica.*
+*Imagem ilustrativa com dados demonstrativos.*
 
-O envio de interesse não confirma reserva nem garante disponibilidade. Reservas e pagamentos não são anunciados como operação comercial.
+`Next.js` · `React` · `TypeScript` · `PostgreSQL` · `Drizzle` · `Supabase`
 
-**[Conhecer o produto](https://locacao-carros.vercel.app) · [Ver apresentação técnica pública](projects/locorienta.md)**
+[Apresentação técnica](projects/locorienta.md) · [Vitrine pública](https://locacao-carros.vercel.app) · [Arquitetura e segurança](projects/locorienta.md#engenharia-e-tecnologias)
 
-[Fluxo do produto](projects/locorienta.md#como-a-plataforma-funciona) · [Visuais ilustrativos](projects/locorienta.md#demonstrações-visuais) · [Arquitetura e segurança](projects/locorienta.md#engenharia-e-tecnologias) · [Evidências e limites](projects/locorienta.md#evidências-e-limites-de-validação)
+### 03 · [Planeja Inclusão — planejamento educacional individualizado](projects/planeja-inclusao.md)
 
-### ♿ [Planeja Inclusão — planejamento e acompanhamento educacional individualizado](projects/planeja-inclusao.md)
+**Versão operacional em validação · Código-fonte privado**
 
-**Produto Improve em validação · Código-fonte privado**
+Aplicação web de apoio à organização de observações, objetivos, orientações e planos educacionais, com exportação em PDF, arquivo JSON editável, autenticação e separação entre identidade profissional e dados de planejamento.
 
-Aplicação web para apoiar profissionais da educação na organização de observações, objetivos, alternativas de orientação, adaptações e revisão de planos educacionais. O fluxo permite tomar decisões explícitas, gerar prévias, exportar PDF e salvar um arquivo JSON editável localmente. A identidade profissional é separada dos dados do planejamento.
+`Next.js` · `React` · `TypeScript` · `Supabase Auth` · `Vitest` · `Playwright`
 
-**Engenharia:** Next.js, React, TypeScript, Supabase Auth, validação no servidor, testes automatizados e GitHub Actions. O cadastro é restrito; a autenticação hospedada e a entrega de e-mails ainda aguardam validação de ponta a ponta.
+[Apresentação técnica](projects/planeja-inclusao.md) · [Evidências e limites](projects/planeja-inclusao.md#evidências-de-qualidade-e-limites)
 
-**[Ver a apresentação técnica pública](projects/planeja-inclusao.md)** · [Fluxo funcional](projects/planeja-inclusao.md#como-funciona) · [Arquitetura e decisões](projects/planeja-inclusao.md#engenharia-e-decisões) · [Evidências e limites](projects/planeja-inclusao.md#evidências-de-qualidade-e-limites)
+<details>
+<summary>Histórico do produto: protótipo Percurso</summary>
 
-### Histórico: [Percurso — Educação Inclusiva](projects/percurso.md)
+O protótipo explorou o fluxo avaliação → indicadores → habilidades → objetivos → atividades → documento. As capturas disponíveis são históricas e utilizam dados fictícios.
 
-**Protótipo anterior em Discovery · Código-fonte privado**
+[Conhecer o protótipo e suas capturas](projects/percurso.md)
 
-O Percurso investigou a sequência avaliação → indicadores → habilidades → objetivos → atividades → documento. As [capturas reais dessa versão anterior](projects/percurso.md#capturas-reais-do-protótipo) continuam disponíveis com dados fictícios, identificadas como históricas; não representam as telas atuais do Planeja Inclusão.
+</details>
 
-[Conhecer o histórico do protótipo](projects/percurso.md)
+### 04 · Aplicação mobile e backend — projeto privado
 
-## Formação e trajetória
+**Desenvolvimento em andamento · Validação local**
 
-Curso **Ciência da Computação**, com previsão de conclusão em **dezembro de 2028**. Trago experiência anterior em operações industriais, análise de processos, resolução de problemas e melhoria contínua para o desenvolvimento de software.
+Desenvolvimento de uma aplicação mobile integrada a uma API e banco relacional, com autenticação, permissões, persistência, fluxos de negócio e testes de integração. O código e os detalhes comerciais são mantidos em caráter privado. A homologação externa e a validação nativa final estão pendentes.
 
-## Oportunidades e colaboração
+`React Native` · `Expo` · `TypeScript` · `Fastify` · `PostgreSQL`
 
-Tenho interesse em posições de **desenvolvimento backend ou full-stack**, além de projetos e parcerias para digitalização de operações e criação de produtos. Disponível para trabalho remoto, híbrido, presencial e mudança de cidade.
+## Formação e experiência
+
+**Ciência da Computação — graduação em andamento**  
+Previsão de conclusão: dezembro de 2028.
+
+Experiência profissional anterior em processos de manufatura eletrônica SMD, programação de equipamentos, análise de capacidade e rastreabilidade, indicadores operacionais e automação de rotinas. Essa trajetória complementa minha atuação no desenvolvimento de sistemas e na análise de problemas operacionais.
+
+## Oportunidades
+
+Aberto a oportunidades em desenvolvimento backend, full-stack, integração de sistemas e estágio em tecnologia. Disponível para atuação presencial, híbrida ou remota, inclusive mudança de cidade.
 
 **Contato:** [LinkedIn](https://www.linkedin.com/in/wallancyraniery/) · [GitHub](https://github.com/wallancyraniery)
 
 ---
 
-<details>
-<summary>English summary</summary>
+## English summary
 
-Software developer working across **backend, full-stack engineering and product development**, with experience in TypeScript, Next.js, React, Python, PostgreSQL, Docker, Supabase, and automated testing.
+Software developer focused on backend, full-stack and mobile engineering, with a background in electronics manufacturing and industrial process improvement.
 
-I help build practical software solutions for operational problems, from requirements and product decisions to architecture, implementation, security and validation. Current highlights include **LocOrienta** (private-code SaaS in pilot deployment) and **Planeja Inclusão**, an invitation-only educational-planning product under professional review, with private source code and a public technical case study. The earlier Percurso prototype is documented separately.
+My portfolio includes a public distributed financial transaction processor validated with PostgreSQL and emulated SQS, private web applications for fleet operations and educational planning, and ongoing private mobile/backend development. I focus on data consistency, authorization, system integration, automated testing and practical software delivery.
 
-Open to backend/full-stack roles, software projects and collaboration.
+Computer Science undergraduate, expected graduation in December 2028. Open to backend, full-stack and software engineering opportunities, including internships, remote, hybrid and on-site roles.
 
-</details>
+[Connect on LinkedIn](https://www.linkedin.com/in/wallancyraniery/)
