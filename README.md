@@ -12,8 +12,8 @@ Atuo no desenvolvimento de aplicações web e mobile, APIs, sistemas distribuíd
 | --- | --- |
 | **Software Engineering** | Desenvolvimento de aplicações, definição de requisitos, testes automatizados, documentação e entrega de software |
 | **Backend Development** | APIs REST, autenticação, autorização, regras de negócio e integrações |
-| **Mobile Development** | Aplicação Android/iOS com React Native e Expo, integrada a API e banco relacional; homologação web fechada |
-| **Cloud Computing** | Homologação na Railway, publicação na Vercel e preparação documentada de infraestrutura para AWS Lightsail, ainda sem implantação na AWS |
+| **Mobile Development** | Desenvolvimento de aplicações multiplataforma com React Native e Expo, integração com serviços e validação de software |
+| **Cloud Computing** | Experiência de projetos com Railway e Vercel; estudos e preparação local de infraestrutura para AWS Lightsail, sem implantação AWS |
 | **Software Architecture** | Organização de módulos e contratos, integração entre camadas, isolamento de organizações e sistemas distribuídos |
 | **DevOps** | Linux, Docker, Docker Compose, GitHub Actions, preparação de ambientes, backup e recuperação |
 | **Database Engineering** | PostgreSQL, SQL, migrations, integridade transacional, concorrência e controle de acesso |
@@ -40,22 +40,13 @@ Backend para processamento de operações financeiras via HTTP e mensageria, com
 
 [Repositório](https://github.com/wallancyraniery/jungle-backend-challenge) · [Arquitetura](https://github.com/wallancyraniery/jungle-backend-challenge/blob/main/ARCHITECTURE.md) · [Resultados e metodologia](https://github.com/wallancyraniery/jungle-backend-challenge/blob/main/docs/desempenho.md)
 
-### 02 · Marketplace mobile e backend
+### 02 · Desenvolvimento de software — projeto comercial confidencial
 
-**Projeto para cliente · Código-fonte privado · Homologação web fechada**
+**Projeto privado · Desenvolvimento e validação em andamento**
 
-Aplicação Android/iOS em desenvolvimento, com API, autenticação, autorização por papéis, catálogo de profissionais, disponibilidade, solicitações de atendimento e persistência relacional.
+Atuação em desenvolvimento de software envolvendo aplicações mobile, backend, bancos de dados relacionais, integração de serviços, qualidade e preparação de infraestrutura. O trabalho inclui definição de requisitos, desenvolvimento assistido por IA, revisão técnica e validação em ambiente restrito.
 
-- Fluxos integrados entre aplicativo, API e banco de dados, com validação de conflitos de agenda e regras de negócio.
-- Homologação web em ambiente restrito na Railway, com dados sintéticos e pagamentos simulados.
-- Preparação e ensaio local de infraestrutura para AWS Lightsail, com Linux, Docker Compose, segregação de ambientes e procedimentos operacionais. Implantação AWS ainda pendente.
-- Rotinas de backup criptografado, recuperação e proteções operacionais. Integração de pagamentos de produção em desenvolvimento controlado, desabilitada por padrão.
-
-**Evidência registrada:** 22 verificações online bem-sucedidas no checkpoint de homologação de 1 de dezembro de 2026, além de exercícios documentados de concorrência, recuperação e reinício de serviços. O resultado não equivale à aceitação de uma versão nativa autenticada, lançamento comercial ou validação de pagamentos reais.
-
-`React Native` · `Expo` · `TypeScript` · `Fastify` · `Better Auth` · `PostgreSQL` · `Docker` · `Railway`
-
-Código, detalhes comerciais e acesso ao ambiente restrito não são disponibilizados no portfólio.
+A documentação, o código-fonte, as características do produto, as evidências internas e as informações comerciais não são disponibilizados publicamente.
 
 ### 03 · [LocOrienta — gestão de locadoras de veículos](projects/locorienta.md)
 
@@ -134,7 +125,7 @@ Aberto a oportunidades em desenvolvimento de software, backend, full-stack, mobi
 
 Software developer working across software engineering, backend, full-stack and mobile development, software architecture, cloud, DevOps, database engineering and AI-assisted development. My technical qualification in Electronics and professional experience in industrial process engineering complement my ongoing Computer Science degree (expected December 2028).
 
-My portfolio includes a public distributed financial transaction processor, a private mobile marketplace with documented restricted web acceptance testing on Railway, fleet management and educational planning applications, and a dependency-free artist website published on GitHub Pages. I focus on data integrity, authorization, automated testing, documented decisions and practical delivery, with AI agents supporting implementation and testing. AWS Lightsail infrastructure has been prepared and rehearsed locally; an AWS deployment remains pending. Local tests, restricted acceptance testing and production readiness are treated as separate milestones.
+My portfolio includes a public distributed financial transaction processor, confidential commercial software development, fleet management and educational planning applications, and a dependency-free artist website published on GitHub Pages. I focus on data integrity, authorization, automated testing, documented decisions and practical delivery, with AI agents supporting implementation and testing. My cloud experience includes Railway and Vercel, as well as local infrastructure preparation for AWS Lightsail; an AWS deployment remains pending. Local tests, restricted acceptance testing and production readiness are separate milestones. Confidential product details and internal evidence are not published.
 
 Open to software development opportunities and internships, including remote, hybrid and on-site roles.
 
