@@ -1,10 +1,26 @@
 # Wallancy Raniery
 
-**Desenvolvedor de software | Backend · Full-stack · Mobile**
+**Desenvolvedor de Software | Software Engineering · Backend & Full Stack · Mobile · Cloud & DevOps**
 
-Desenvolvo aplicações, APIs e integrações, com atenção à consistência dos dados, segurança, testes e entrega de software. Minha formação técnica em Eletrônica e minha experiência em processos industriais SMD complementam a graduação em Ciência da Computação e a atuação em desenvolvimento.
+Atuo no desenvolvimento de aplicações web e mobile, APIs, sistemas distribuídos e integrações, com atenção à arquitetura, consistência de dados, segurança, qualidade e operação de software. Utilizo agentes de IA como apoio à implementação e aos testes, participando da definição de requisitos, das decisões técnicas e da revisão das entregas. Minha formação técnica em Eletrônica e minha experiência em engenharia de processos industriais SMD complementam a graduação em Ciência da Computação.
 
 [LinkedIn](https://www.linkedin.com/in/wallancyraniery/) · [Projetos](#projetos-em-destaque) · [English summary](#english-summary)
+
+## Áreas de atuação e evidências
+
+| Área | Fundamentação nos projetos e na experiência profissional |
+| --- | --- |
+| **Software Engineering** | Desenvolvimento de aplicações, definição de requisitos, testes automatizados, documentação e entrega de software |
+| **Backend Development** | APIs REST, autenticação, autorização, regras de negócio e integrações |
+| **Mobile Development** | Aplicação Android/iOS com React Native e Expo, integrada a API e banco relacional; homologação web fechada |
+| **Cloud Computing** | Homologação na Railway, publicação na Vercel e preparação documentada de infraestrutura para AWS Lightsail, ainda sem implantação na AWS |
+| **Software Architecture** | Organização de módulos e contratos, integração entre camadas, isolamento de organizações e sistemas distribuídos |
+| **DevOps** | Linux, Docker, Docker Compose, GitHub Actions, preparação de ambientes, backup e recuperação |
+| **Database Engineering** | PostgreSQL, SQL, migrations, integridade transacional, concorrência e controle de acesso |
+| **AI-Assisted Development** | Uso de agentes de IA na implementação, investigação técnica e testes, com revisão e critérios de aceitação |
+| **Process Engineering** | Experiência profissional em manufatura eletrônica SMD, capacidade produtiva, automação, rastreabilidade e melhoria contínua |
+
+Essas áreas descrevem a prática e as evidências dos projetos, não certificações, senioridade especializada ou domínio autônomo de todas as tecnologias.
 
 ## Projetos em destaque
 
@@ -31,12 +47,13 @@ Backend para processamento de operações financeiras via HTTP e mensageria, com
 Aplicação Android/iOS em desenvolvimento, com API, autenticação, autorização por papéis, catálogo de profissionais, disponibilidade, solicitações de atendimento e persistência relacional.
 
 - Fluxos integrados entre aplicativo, API e banco de dados, com validação de conflitos de agenda e regras de negócio.
-- Homologação web em ambiente restrito, com dados sintéticos e pagamentos simulados.
-- Preparação de infraestrutura, rotinas de backup e recuperação e proteções operacionais. Integração de pagamentos de produção em desenvolvimento controlado, desabilitada por padrão.
+- Homologação web em ambiente restrito na Railway, com dados sintéticos e pagamentos simulados.
+- Preparação e ensaio local de infraestrutura para AWS Lightsail, com Linux, Docker Compose, segregação de ambientes e procedimentos operacionais. Implantação AWS ainda pendente.
+- Rotinas de backup criptografado, recuperação e proteções operacionais. Integração de pagamentos de produção em desenvolvimento controlado, desabilitada por padrão.
 
 **Evidência registrada:** 22 verificações online bem-sucedidas no checkpoint de homologação de 1 de dezembro de 2026, além de exercícios documentados de concorrência, recuperação e reinício de serviços. O resultado não equivale à aceitação de uma versão nativa autenticada, lançamento comercial ou validação de pagamentos reais.
 
-`React Native` · `Expo` · `TypeScript` · `Fastify` · `Better Auth` · `PostgreSQL` · `Docker`
+`React Native` · `Expo` · `TypeScript` · `Fastify` · `Better Auth` · `PostgreSQL` · `Docker` · `Railway`
 
 Código, detalhes comerciais e acesso ao ambiente restrito não são disponibilizados no portfólio.
 
@@ -82,11 +99,13 @@ A implementação utiliza HTML, CSS e JavaScript sem frameworks ou etapas de com
 
 | Área | Tecnologias e práticas presentes nos projetos |
 | --- | --- |
-| Backend | Python, TypeScript, Node.js, Bun, NestJS, Fastify, APIs REST |
+| Backend | TypeScript, Node.js, Bun, NestJS, Fastify, APIs REST; Python em aprofundamento |
 | Dados | PostgreSQL, SQL, Drizzle ORM, MikroORM, migrations, transações, autorização |
 | Sistemas distribuídos | Mensageria SQS, idempotência, concorrência, inbox/outbox, recuperação |
 | Web e mobile | HTML, CSS, JavaScript, React, Next.js, React Native, Expo |
-| Engenharia e operação | Linux, Git, Docker, GitHub Actions, Supabase, Vercel, GitHub Pages, testes automatizados |
+| Cloud e operação | Railway, Supabase, Vercel, GitHub Pages; AWS Lightsail em preparação |
+| DevOps e qualidade | Linux, Git, Docker, Docker Compose, GitHub Actions, testes automatizados, backup e recuperação |
+| Desenvolvimento assistido por IA | Agentes de programação, revisão de alterações e validação de entregas |
 
 ## Abordagem de engenharia
 
@@ -97,15 +116,15 @@ A implementação utiliza HTML, CSS e JavaScript sem frameworks ou etapas de com
 
 ## Formação e experiência
 
-**Ciência da Computação** — graduação em andamento, conclusão prevista para dezembro de 2028.
+**Ciência da Computação — Estácio** — graduação em andamento, conclusão prevista para dezembro de 2028.
 
-**Técnico em Eletrônica** — formação concluída.
+**Técnico em Eletrônica — CEP Brazópolis** — formação concluída em dezembro de 2016.
 
 Experiência profissional em manufatura eletrônica SMD, programação de equipamentos, análise de capacidade, rastreabilidade, indicadores e automação de rotinas. Essa trajetória fundamenta minha abordagem de melhoria contínua, investigação de falhas e organização de processos.
 
 ## Contato e oportunidades
 
-Aberto a oportunidades em desenvolvimento de software, backend, full-stack, integração de sistemas e estágio em tecnologia, em modelos presencial, híbrido ou remoto.
+Aberto a oportunidades em desenvolvimento de software, backend, full-stack, mobile, cloud, integração de sistemas, automação e estágio em tecnologia, em modelos presencial, híbrido ou remoto, inclusive com possibilidade de mudança de cidade.
 
 [LinkedIn](https://www.linkedin.com/in/wallancyraniery/) · [GitHub](https://github.com/wallancyraniery)
 
@@ -113,9 +132,9 @@ Aberto a oportunidades em desenvolvimento de software, backend, full-stack, inte
 
 ## English summary
 
-Software developer focused on backend, full-stack and mobile applications. I have a technical qualification in Electronics, a professional background in electronic manufacturing process improvement, and am pursuing a Computer Science degree (expected December 2028).
+Software developer working across software engineering, backend, full-stack and mobile development, software architecture, cloud, DevOps, database engineering and AI-assisted development. My technical qualification in Electronics and professional experience in industrial process engineering complement my ongoing Computer Science degree (expected December 2028).
 
-My portfolio includes a public distributed financial transaction processor, a private mobile marketplace with documented closed web homologation, fleet management and educational planning applications, and a dependency-free artist website published on GitHub Pages. I focus on data integrity, authorization, automated testing, documented engineering decisions and practical delivery. Local tests, restricted homologation and production readiness are treated as separate milestones.
+My portfolio includes a public distributed financial transaction processor, a private mobile marketplace with documented restricted web acceptance testing on Railway, fleet management and educational planning applications, and a dependency-free artist website published on GitHub Pages. I focus on data integrity, authorization, automated testing, documented decisions and practical delivery, with AI agents supporting implementation and testing. AWS Lightsail infrastructure has been prepared and rehearsed locally; an AWS deployment remains pending. Local tests, restricted acceptance testing and production readiness are treated as separate milestones.
 
 Open to software development opportunities and internships, including remote, hybrid and on-site roles.
 
