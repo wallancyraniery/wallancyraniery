@@ -1,132 +1,93 @@
-# Wallancy Raniery
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/banner.png">
+  <img src="assets/profile/banner.gif" alt="Wallancy Raniery — software developer e músico. Ciência da Computação e Eletrônica." width="960">
+</picture>
 
-**Desenvolvedor de Software | Software Engineering · Backend & Full Stack · Mobile · Cloud & DevOps**
+Desenvolvedor de software, estudante de Ciência da Computação e técnico em Eletrônica. Comecei a programar em 2015 e construí minha trajetória profissional na indústria eletrônica, trabalhando com processos, automação, rastreabilidade e análise de dados. Hoje desenvolvo aplicações web e mobile, APIs e sistemas orientados a problemas reais.
 
-Atuo no desenvolvimento de aplicações web e mobile, APIs, sistemas distribuídos e integrações, com atenção à arquitetura, consistência de dados, segurança, qualidade e operação de software. Utilizo agentes de IA como apoio à implementação e aos testes, participando da definição de requisitos, das decisões técnicas e da revisão das entregas. Minha formação técnica em Eletrônica e minha experiência em engenharia de processos industriais SMD complementam a graduação em Ciência da Computação.
-
-[LinkedIn](https://www.linkedin.com/in/wallancyraniery/) · [Projetos](#projetos-em-destaque) · [English summary](#english-summary)
-
-## Áreas de atuação e evidências
-
-| Área | Fundamentação nos projetos e na experiência profissional |
-| --- | --- |
-| **Software Engineering** | Desenvolvimento de aplicações, definição de requisitos, testes automatizados, documentação e entrega de software |
-| **Backend Development** | APIs REST, autenticação, autorização, regras de negócio e integrações |
-| **Mobile Development** | Desenvolvimento de aplicações multiplataforma com React Native e Expo, integração com serviços e validação de software |
-| **Cloud Computing** | Experiência de projetos com Railway e Vercel; estudos e preparação local de infraestrutura para AWS Lightsail, sem implantação AWS |
-| **Software Architecture** | Organização de módulos e contratos, integração entre camadas, isolamento de organizações e sistemas distribuídos |
-| **DevOps** | Linux, Docker, Docker Compose, GitHub Actions, preparação de ambientes, backup e recuperação |
-| **Database Engineering** | PostgreSQL, SQL, migrations, integridade transacional, concorrência e controle de acesso |
-| **AI-Assisted Development** | Uso de agentes de IA na implementação, investigação técnica e testes, com revisão e critérios de aceitação |
-| **Process Engineering** | Experiência profissional em manufatura eletrônica SMD, capacidade produtiva, automação, rastreabilidade e melhoria contínua |
-
-Essas áreas descrevem a prática e as evidências dos projetos, não certificações, senioridade especializada ou domínio autônomo de todas as tecnologias.
+[LinkedIn](https://www.linkedin.com/in/wallancyraniery/) · [Projetos](#projetos-em-destaque) · [Minha música](https://wallancyraniery.github.io/musica/) · [English](#english-summary)
 
 ## Projetos em destaque
 
-### 01 · [Processador distribuído de transações financeiras](https://github.com/wallancyraniery/jungle-backend-challenge)
+### [Jungle Backend Challenge](https://github.com/wallancyraniery/jungle-backend-challenge) · Backend & sistemas distribuídos
 
-**Desafio técnico · Repositório público**
+Processador de transações financeiras com API HTTP, mensageria, controle de concorrência, idempotência, ledger transacional e mecanismos de recuperação. Em ensaios locais de carga, o projeto registrou **288 operações sintéticas**, sem erros técnicos e com todas as carteiras conciliadas. Não representa capacidade homologada em produção.
 
-Backend para processamento de operações financeiras via HTTP e mensageria, com concorrência, reentregas e recuperação de processos.
+`TypeScript` `Bun` `NestJS` `PostgreSQL` `MikroORM` `SQS` `Docker`
 
-- Modelagem monetária com `bigint` e PostgreSQL `numeric`, ledger imutável, reconciliação e transações atômicas.
-- Idempotência persistente, controle de concorrência por carteira, inbox/outbox e workers de recuperação.
-- Validação com PostgreSQL, mensageria SQS emulada e múltiplos processos da aplicação.
+[Repositório](https://github.com/wallancyraniery/jungle-backend-challenge) · [Arquitetura](https://github.com/wallancyraniery/jungle-backend-challenge/blob/main/ARCHITECTURE.md) · [Resultados de carga](https://github.com/wallancyraniery/jungle-backend-challenge/blob/main/docs/desempenho.md)
 
-**Evidência registrada:** 288 operações sintéticas em ensaios locais de carga, sem erros técnicos e com todas as carteiras conciliadas. Não representa capacidade em produção ou homologação na AWS.
+### Desenvolvimento mobile · Projeto confidencial
 
-`TypeScript` · `Bun` · `NestJS` · `PostgreSQL` · `MikroORM` · `SQS` · `Docker`
+Desenvolvimento de aplicação multiplataforma para Android e iOS, com integração entre interface mobile, API, autenticação, persistência e infraestrutura. Participação na definição de requisitos, implementação, testes e validação em ambiente restrito. Código, identidade do produto e detalhes internos permanecem privados.
 
-[Repositório](https://github.com/wallancyraniery/jungle-backend-challenge) · [Arquitetura](https://github.com/wallancyraniery/jungle-backend-challenge/blob/main/ARCHITECTURE.md) · [Resultados e metodologia](https://github.com/wallancyraniery/jungle-backend-challenge/blob/main/docs/desempenho.md)
+`React Native` `Expo` `TypeScript` `Node.js` `Fastify` `PostgreSQL` `Docker` `Railway`
 
-### 02 · Desenvolvimento de software — projeto comercial confidencial
+### [Banda Teréns](https://bandaterens.github.io/terens/) · Engenharia web & experiência digital
 
-**Projeto privado · Desenvolvimento e validação em andamento**
+Site publicado com arquitetura estática, gerador próprio em Node.js, JavaScript modular e processamento de mídia em Python. Inclui galeria, player, mapa da trajetória de shows, testes de interface e pipeline de publicação automatizado.
 
-Atuação em desenvolvimento de software envolvendo aplicações mobile, backend, bancos de dados relacionais, integração de serviços, qualidade e preparação de infraestrutura. O trabalho inclui definição de requisitos, desenvolvimento assistido por IA, revisão técnica e validação em ambiente restrito.
+`HTML` `CSS` `JavaScript` `Node.js` `Python` `Playwright` `GitHub Actions` `GitHub Pages`
 
-A documentação, o código-fonte, as características do produto, as evidências internas e as informações comerciais não são disponibilizados publicamente.
+[Site](https://bandaterens.github.io/terens/) · [Código-fonte](https://github.com/bandaterens/terens)
 
-### 03 · [LocOrienta — gestão de locadoras de veículos](projects/locorienta.md)
+### [IMPROVE](https://improve-website.pages.dev/) · Site institucional
 
-**Aplicação web · Implantação piloto em desenvolvimento**
+Projeto colaborativo de desenvolvimento web com interface responsiva, animações em Canvas, navegação, SEO, pré-renderização e fluxo de contato. Construção e publicação com Vite e Cloudflare Pages.
 
-Plataforma para cadastro de frota, publicação de vitrines por locadora e acompanhamento de manifestações de interesse, com autenticação, autorização e isolamento por organização.
+`React` `TypeScript` `Vite` `CSS` `Canvas` `Cloudflare Pages`
 
-<a href="projects/locorienta.md"><img src="projects/assets/locorienta/plataforma_inteligente_para_locadoras.png" width="380" alt="Mockup ilustrativo da plataforma LocOrienta"></a>
+[Site](https://improve-website.pages.dev/)
 
-*Mockup ilustrativo, com dados demonstrativos. Não representa uma captura funcional da aplicação hospedada.*
+### [Raniery — página artística](https://wallancyraniery.github.io/musica/) · Frontend autoral
 
-`Next.js` · `React` · `TypeScript` · `PostgreSQL` · `Drizzle ORM` · `Supabase`
+Experiência digital que conecta música e tecnologia: iluminação dinâmica, player de vídeo personalizado, galeria interativa e contato para shows. HTML, CSS e JavaScript sem framework ou dependências de produção.
 
-[Estudo de caso](projects/locorienta.md) · [Vitrine pública](https://locacao-carros.vercel.app)
+`HTML` `CSS` `JavaScript` `GitHub Pages`
 
-### 04 · [Planeja Inclusão — planejamento educacional individualizado](projects/planeja-inclusao.md)
+[Conhecer meu trabalho musical](https://wallancyraniery.github.io/musica/) · [Código-fonte](https://github.com/wallancyraniery/musica)
 
-**Aplicação web · Versão operacional em validação**
+### [Planeja Inclusão](projects/planeja-inclusao.md) · Full-stack & educação
 
-Ferramenta de apoio à organização de observações, objetivos, orientações e atividades, com revisão humana, exportação explícita em PDF e JSON versionado e separação entre identidade profissional e conteúdo individual do planejamento.
+Ferramenta de apoio ao planejamento educacional individualizado, com autenticação, fluxos de revisão e exportação de PDF e JSON. Código privado; versão em validação técnica e profissional.
 
-O projeto evoluiu do protótipo Percurso. Os testes documentados incluem fluxos de planejamento, segurança e autenticação local dedicada. A validação de autenticação hospedada e a revisão profissional independente permanecem distintas das evidências locais.
+`Next.js` `React` `TypeScript` `Supabase` `Vitest` `Playwright`
 
-`Next.js` · `React` · `TypeScript` · `Supabase Auth` · `Vitest` · `Playwright`
+[Estudo de caso](projects/planeja-inclusao.md)
 
-[Estudo de caso](projects/planeja-inclusao.md) · [Histórico do protótipo Percurso](projects/percurso.md)
+## Tecnologias & práticas
 
-### 05 · [Wallancy Raniery — página artística](https://github.com/wallancyraniery/musica)
+| Área | Stack |
+| :--- | :--- |
+| Linguagens | `TypeScript` `JavaScript` `Python` `SQL` `VBA` |
+| Web | `React` `Next.js` `Vite` `HTML` `CSS` `Tailwind CSS` |
+| Backend | `Node.js` `Bun` `NestJS` `Fastify` `REST APIs` |
+| Mobile | `React Native` `Expo` |
+| Dados | `PostgreSQL` `Supabase` `Drizzle ORM` `MikroORM` |
+| Infraestrutura | `Linux` `Docker` `Docker Compose` `Git` `GitHub Actions` |
+| Deploy | `Cloudflare Pages` `GitHub Pages` `Railway` `Vercel` `Netlify` |
+| Qualidade | `Playwright` `Vitest` `Testes automatizados` `CI/CD` |
 
-**Site estático · Publicado no GitHub Pages**
+## Da indústria ao software
 
-Página de apresentação musical com identidade visual própria, iluminação dinâmica associada às fotografias, player de vídeo personalizado, galeria interativa e fluxo de contato para shows via WhatsApp.
+- **Ciência da Computação — Estácio:** graduação em andamento, conclusão prevista em dezembro de 2028.
+- **Técnico em Eletrônica — CEP Brazópolis:** formação concluída em 2016.
+- **Experiência industrial:** quase quatro anos na manufatura eletrônica SMD, com programação de equipamentos, capacidade produtiva, rastreabilidade, indicadores e automação de rotinas em Excel/VBA.
 
-A implementação utiliza HTML, CSS e JavaScript sem frameworks ou etapas de compilação. Inclui fonte local licenciada, metadados de compartilhamento, layout responsivo e tratamento da preferência por movimento reduzido. A validação independente de acessibilidade e desempenho ainda é uma oportunidade de melhoria.
+Aplico essa experiência à engenharia de software: entendimento de requisitos, modelagem de soluções, integridade de dados, testes automatizados, documentação e revisão de entregas. Utilizo agentes de IA como ferramentas de apoio à implementação e à análise técnica.
 
-`HTML` · `CSS` · `JavaScript` · `GitHub Pages`
+**Em busca de estágio remunerado em desenvolvimento de software (4 a 6 horas diárias)**, em modelos presencial, híbrido ou remoto, com disponibilidade para mudança.
 
-[Site publicado](https://wallancyraniery.github.io/musica/) · [Código-fonte](https://github.com/wallancyraniery/musica)
+## Histórico de projetos
 
-## Competências técnicas
-
-| Área | Tecnologias e práticas presentes nos projetos |
-| --- | --- |
-| Backend | TypeScript, Node.js, Bun, NestJS, Fastify, APIs REST; Python em aprofundamento |
-| Dados | PostgreSQL, SQL, Drizzle ORM, MikroORM, migrations, transações, autorização |
-| Sistemas distribuídos | Mensageria SQS, idempotência, concorrência, inbox/outbox, recuperação |
-| Web e mobile | HTML, CSS, JavaScript, React, Next.js, React Native, Expo |
-| Cloud e operação | Railway, Supabase, Vercel, GitHub Pages; AWS Lightsail em preparação |
-| DevOps e qualidade | Linux, Git, Docker, Docker Compose, GitHub Actions, testes automatizados, backup e recuperação |
-| Desenvolvimento assistido por IA | Agentes de programação, revisão de alterações e validação de entregas |
-
-## Abordagem de engenharia
-
-- Definir escopo, contratos e critérios de aceitação antes de implementar.
-- Privilegiar soluções proporcionais ao problema, com responsabilidade sobre dados e permissões.
-- Registrar decisões, resultados de testes e limitações de cada entrega.
-- Separar desenvolvimento, homologação e produção; proteger dados e credenciais.
-
-## Formação e experiência
-
-**Ciência da Computação — Estácio** — graduação em andamento, conclusão prevista para dezembro de 2028.
-
-**Técnico em Eletrônica — CEP Brazópolis** — formação concluída em dezembro de 2016.
-
-Experiência profissional em manufatura eletrônica SMD, programação de equipamentos, análise de capacidade, rastreabilidade, indicadores e automação de rotinas. Essa trajetória fundamenta minha abordagem de melhoria contínua, investigação de falhas e organização de processos.
-
-## Contato e oportunidades
-
-Aberto a oportunidades em desenvolvimento de software, backend, full-stack, mobile, cloud, integração de sistemas, automação e estágio em tecnologia, em modelos presencial, híbrido ou remoto, inclusive com possibilidade de mudança de cidade.
-
-[LinkedIn](https://www.linkedin.com/in/wallancyraniery/) · [GitHub](https://github.com/wallancyraniery)
+[LocOrienta](projects/locorienta.md) — projeto técnico anterior, sem continuidade comercial. &nbsp;·&nbsp; [Percurso](projects/percurso.md) — protótipo de origem do Planeja Inclusão.
 
 ---
 
 ## English summary
 
-Software developer working across software engineering, backend, full-stack and mobile development, software architecture, cloud, DevOps, database engineering and AI-assisted development. My technical qualification in Electronics and professional experience in industrial process engineering complement my ongoing Computer Science degree (expected December 2028).
+Software developer and Computer Science student (expected graduation: December 2028), with a technical background in Electronics and nearly four years of industrial process experience. I build web and mobile applications, APIs and distributed backend systems, focusing on data integrity, automated tests, documented decisions and delivery. My portfolio includes public websites, a distributed financial transaction challenge and private applications under development.
 
-My portfolio includes a public distributed financial transaction processor, confidential commercial software development, fleet management and educational planning applications, and a dependency-free artist website published on GitHub Pages. I focus on data integrity, authorization, automated testing, documented decisions and practical delivery, with AI agents supporting implementation and testing. My cloud experience includes Railway and Vercel, as well as local infrastructure preparation for AWS Lightsail; an AWS deployment remains pending. Local tests, restricted acceptance testing and production readiness are separate milestones. Confidential product details and internal evidence are not published.
-
-Open to software development opportunities and internships, including remote, hybrid and on-site roles.
+Open to paid software development internships, including remote, hybrid and on-site opportunities.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/wallancyraniery/)
